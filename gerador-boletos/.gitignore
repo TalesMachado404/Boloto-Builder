@@ -1,0 +1,16 @@
+# Compilados (Pasta de saída do Java)
+/target/
+/bin/
+*.class
+
+# Arquivos do Eclipse (Configurações da sua máquina)
+.settings/
+.project
+.classpath
+
+# Arquivos do Sistema Operacional
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
